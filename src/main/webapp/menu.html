@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Food Menu</title>
+
+<style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #ff4d4d;
+  color: #fff;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar h2 { font-size: 22px; }
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+.nav-links a:hover { text-decoration: underline; }
+
+/* Page Title */
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* Grid */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 40px 40px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: 0.25s;
+}
+.card:hover { transform: translateY(-6px); }
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Body */
+.card-body {
+  padding: 14px;
+}
+.card-body h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+.desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* Info Row */
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.rating {
+  background: green;
+  color: white;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff4d4d;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn:hover {
+  background: #e60000;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🍽 FoodieExpress</h2>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Restaurants</a>
+    <a href="#">Cart</a>
+    <a href="#">Profile</a>
+    <a href="#">Login</a>
+  </div>
+</div>
+
+<!-- TITLE -->
+<div class="title">Popular Menu Items</div>
+
+<!-- MENU CARDS -->
+<div class="container">
+
+  <!-- 1 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?pizza" />
+    <div class="card-body">
+      <h3>Margherita Pizza</h3>
+      <p class="desc">Classic cheese pizza with tomato sauce and mozzarella.</p>
+      <div class="info">
+        <span class="rating">4.6 ⭐</span>
+        <span class="price">₹199</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?burger" />
+    <div class="card-body">
+      <h3>Chicken Burger</h3>
+      <p class="desc">Juicy grilled chicken patty with cheese and lettuce.</p>
+      <div class="info">
+        <span class="rating">4.4 ⭐</span>
+        <span class="price">₹149</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?biryani" />
+    <div class="card-body">
+      <h3>Chicken Biryani</h3>
+      <p class="desc">Aromatic basmati rice cooked with spicy chicken masala.</p>
+      <div class="info">
+        <span class="rating">4.8 ⭐</span>
+        <span class="price">₹249</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?pasta" />
+    <div class="card-body">
+      <h3>White Sauce Pasta</h3>
+      <p class="desc">Creamy pasta with veggies and Italian herbs.</p>
+      <div class="info">
+        <span class="rating">4.5 ⭐</span>
+        <span class="price">₹189</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?sandwich" />
+    <div class="card-body">
+      <h3>Veg Sandwich</h3>
+      <p class="desc">Fresh vegetables with buttered bread slices.</p>
+      <div class="info">
+        <span class="rating">4.2 ⭐</span>
+        <span class="price">₹99</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?coffee" />
+    <div class="card-body">
+      <h3>Cappuccino</h3>
+      <p class="desc">Hot coffee topped with milk foam and chocolate dust.</p>
+      <div class="info">
+        <span class="rating">4.7 ⭐</span>
+        <span class="price">₹129</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?chicken" />
+    <div class="card-body">
+      <h3>Grilled Chicken</h3>
+      <p class="desc">Spicy grilled chicken served with salad.</p>
+      <div class="info">
+        <span class="rating">4.6 ⭐</span>
+        <span class="price">₹299</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?fries" />
+    <div class="card-body">
+      <h3>French Fries</h3>
+      <p class="desc">Crispy golden fries with special seasoning.</p>
+      <div class="info">
+        <span class="rating">4.3 ⭐</span>
+        <span class="price">₹79</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?dessert" />
+    <div class="card-body">
+      <h3>Chocolate Cake</h3>
+      <p class="desc">Rich chocolate layered cake with cream frosting.</p>
+      <div class="info">
+        <span class="rating">4.9 ⭐</span>
+        <span class="price">₹159</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="card">
+    <img src="https://source.unsplash.com/600x400/?noodles" />
+    <div class="card-body">
+      <h3>Veg Noodles</h3>
+      <p class="desc">Stir-fried noodles with fresh vegetables and sauces.</p>
+      <div class="info">
+        <span class="rating">4.4 ⭐</span>
+        <span class="price">₹179</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 FoodieExpress | Online Food Delivery System
+</footer>
+
+</body>
+</html>

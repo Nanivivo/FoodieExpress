@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Delivery - Restaurants</title>
+
+<style>
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    background: #ff4d4d;
+    color: white;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- PAGE HEADING ---------- */
+.heading {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* ---------- RESTAURANT GRID ---------- */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 0 50px 50px;
+}
+
+/* ---------- CARD ---------- */
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* CARD CONTENT */
+.card-body {
+    padding: 15px;
+}
+
+.card-body h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.location {
+    color: gray;
+    font-size: 14px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* RATING BADGE */
+.rating {
+    background: green;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* EST TIME */
+.time {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>🍔 FoodieExpress</h2>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Cart</a>
+        <a href="#">Profile</a>
+        <a href="#">Login</a>
+    </div>
+</div>
+
+<!-- HEADING -->
+<div class="heading">Top Restaurants Near You</div>
+
+<!-- RESTAURANT CARDS -->
+<div class="container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?pizza" />
+        <div class="card-body">
+            <h3>Domino's Pizza</h3>
+            <div class="location">📍 BTM Layout, Bangalore</div>
+            <div class="info">
+                <span class="rating">4.5 ⭐</span>
+                <span class="time">30 mins</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?burger" />
+        <div class="card-body">
+            <h3>KFC</h3>
+            <div class="location">📍 Koramangala, Bangalore</div>
+            <div class="info">
+                <span class="rating">4.2 ⭐</span>
+                <span class="time">25 mins</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?biryani" />
+        <div class="card-body">
+            <h3>Paradise Biryani</h3>
+            <div class="location">📍 Jubilee Hills, Hyderabad</div>
+            <div class="info">
+                <span class="rating">4.6 ⭐</span>
+                <span class="time">35 mins</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?coffee" />
+        <div class="card-body">
+            <h3>Starbucks</h3>
+            <div class="location">📍 MG Road, Bangalore</div>
+            <div class="info">
+                <span class="rating">4.8 ⭐</span>
+                <span class="time">20 mins</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?southindian" />
+        <div class="card-body">
+            <h3>Udupi Grand</h3>
+            <div class="location">📍 Indiranagar, Bangalore</div>
+            <div class="info">
+                <span class="rating">4.3 ⭐</span>
+                <span class="time">28 mins</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/600x400/?chinesefood" />
+        <div class="card-body">
+            <h3>Mainland China</h3>
+            <div class="location">📍 Hitech City, Hyderabad</div>
+            <div class="info">
+                <span class="rating">4.4 ⭐</span>
+                <span class="time">40 mins</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 FoodieExpress | Online Food Delivery System
+</footer>
+
+</body>
+</html>

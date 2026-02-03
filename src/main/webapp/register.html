@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<style>
+body{
+  background:#ff4d4d;
+  font-family:Segoe UI;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  width:380px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h2{text-align:center;margin-bottom:20px;}
+input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+button{
+  width:100%;
+  padding:10px;
+  background:#ff4d4d;
+  border:none;
+  color:white;
+  font-size:16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Register</h2>
+
+<form action="register" method="post">
+<input type="text" name="username" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="password" name="password" placeholder="Password" required>
+<input type="text" name="address" placeholder="Address">
+<input type="text" name="phonenumber" placeholder="Phone Number">
+
+<button type="submit">Register</button>
+</form>
+
+<p style="text-align:center;">Already have account? <a href="login.html">Login</a></p>
+</div>
+
+</body>
+</html>

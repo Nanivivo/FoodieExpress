@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ff4d4d;
+    color: white;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h2 {
+    font-size: 22px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* PAGE CONTAINER */
+.container {
+    display: flex;
+    padding: 30px 60px;
+    gap: 30px;
+}
+
+/* CART ITEMS SECTION */
+.cart-items {
+    flex: 2;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+/* ITEM CARD */
+.item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.item-details {
+    flex: 2;
+}
+
+.item-details h4 {
+    font-size: 16px;
+}
+
+.item-details p {
+    font-size: 13px;
+    color: gray;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff4d4d;
+}
+
+/* QUANTITY BUTTONS */
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+.qty button {
+    padding: 4px 10px;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* REMOVE */
+.remove {
+    color: red;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* BILL SUMMARY */
+.summary {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    height: fit-content;
+}
+
+.summary h3 {
+    margin-bottom: 15px;
+}
+
+.summary div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.total {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ff4d4d;
+    margin-top: 10px;
+}
+
+/* CHECKOUT BUTTON */
+.checkout-btn {
+    width: 100%;
+    padding: 12px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.checkout-btn:hover {
+    background: #e60000;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>🛒 FoodieExpress</h2>
+    <div class="nav-links">
+        <a href="restaurant.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="#">Profile</a>
+        <a href="#">Login</a>
+    </div>
+</div>
+
+<!-- CART PAGE -->
+<div class="container">
+
+    <!-- CART ITEMS -->
+    <div class="cart-items">
+        <h3>Your Cart Items</h3>
+        <br>
+
+        <!-- ITEM 1 -->
+        <div class="item">
+            <img src="https://source.unsplash.com/200x200/?pizza" />
+            <div class="item-details">
+                <h4>Margherita Pizza</h4>
+                <p>Dominos Pizza</p>
+                <div class="qty">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <div class="remove">Remove</div>
+            </div>
+            <div class="price">₹199</div>
+        </div>
+
+    </div>
+
+    <!-- BILL SUMMARY -->
+    <div class="summary">
+        <h3>Bill Details</h3>
+        <div>
+            <span>Item Total</span>
+            <span>₹746</span>
+        </div>
+        <div>
+            <span>Delivery Fee</span>
+            <span>₹40</span>
+        </div>
+        <div>
+            <span>Tax (5%)</span>
+            <span>₹37</span>
+        </div>
+        <hr><br>
+        <div class="total">
+            <span>Total Payable</span>
+            <span>₹823</span>
+        </div>
+
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 FoodieExpress | Online Food Delivery System
+</footer>
+
+</body>
+</html>
